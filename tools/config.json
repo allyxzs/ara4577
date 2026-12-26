@@ -1,0 +1,33 @@
+{
+ "n": 4577,
+ "name": "Home Escape Room Chronicler",
+ "function": "home escape room chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffd670",
+ "layout": "orbit",
+ "port": 45770,
+ "defaults": [
+  34.0,
+  8.5,
+  3.0,
+  6.0
+ ],
+ "result": [
+  25.5,
+  4.25,
+  26.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (escape room builds)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"48\" cy=\"48\" r=\"24\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"7\"/><path d=\"M66 66 L98 98 M84 84 l12 -12 M94 94 l10 -10\" stroke=\"#ffd670\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"48\" r=\"6\" fill=\"#ffd670\"/></svg>"
+}
